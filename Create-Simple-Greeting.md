@@ -9,6 +9,8 @@
   }
 }
 
+```
+
 **application/libraries/People.php**
 
 ``` class People extends Pusat_controller{
@@ -18,6 +20,8 @@
     }
   }
 
+```
+
 **application/controller/Welcome.php**
 
 ``` class Welcome extends People{
@@ -25,4 +29,5 @@
         echo $this->greeting('sweetheart');
     }
 }
+
 ```
