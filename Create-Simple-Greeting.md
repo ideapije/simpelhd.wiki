@@ -8,20 +8,19 @@
       return (empty($word))? 'silent' : $word;
   }
 }
-```
 
 **application/libraries/People.php**
 
-```class People extends Pusat_controller{
+``` class People extends Pusat_controller{
     function greeting($name=''){
          (empty($name))? $statement ='Hello, Anonymous' : $statement='Hello, '.$name; 
         return $this->speak($statement);
     }
   }
-```
+
 **application/controller/Welcome.php**
 
-```class Welcome extends People{
+``` class Welcome extends People{
     function index(){
         echo $this->greeting('sweetheart');
     }
